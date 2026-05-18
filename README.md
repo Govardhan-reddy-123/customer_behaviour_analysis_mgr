@@ -182,8 +182,7 @@ This project demonstrates the complete data analysis lifecycle — from raw data
 ---
 
 ## Author
-
-Kanna
+M. GOVARDHAN REDDY 
 B.Sc (AI) Student | Aspiring Data Analyst & AI Engineer
 
 ```
