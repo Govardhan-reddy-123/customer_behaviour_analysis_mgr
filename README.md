@@ -9,10 +9,10 @@ The main objective of this project is to extract meaningful insights from raw da
 ---
 
 ## Dataset
-- Source: [Add Dataset Source Here]
-- Format: CSV / Excel
-- Records: [Add Number of Rows]
-- Features: [Add Number of Columns]
+- Source: customer_behaviour_dataset
+- Format: CSV 
+- Records: 4K
+- Features: > 20
 
 ### Dataset Includes:
 - Customer Information
